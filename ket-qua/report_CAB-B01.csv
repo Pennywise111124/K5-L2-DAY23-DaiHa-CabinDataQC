@@ -1,0 +1,71 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,Nguyen_Van_An_ngap.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+hoso,cab_2252.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,clip thật P035 không có consent_id
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021: đã rút 2026-12-01
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021: đã rút 2026-12-01
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045: nguoi_tick=nhan_vien
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,"phiếu C001 của P001, clip của P002"
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045: nguoi_tick=nhan_vien
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021: đã rút 2026-12-01
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026: thiếu tick rut_lai
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021: đã rút 2026-12-01
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026: thiếu tick rut_lai
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045: nguoi_tick=nhan_vien
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026: thiếu tick rut_lai
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C045: nguoi_tick=nhan_vien
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026: thiếu tick rut_lai
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,clip thật P039 không có consent_id
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C021: đã rút 2026-12-01
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,phiếu C026: thiếu tick rut_lai
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,dữ liệu synthetic nằm trong tập test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,"P002: train 1 clip, test 5 clip (cab_2094.mp4;cab_2177.mp4;cab_2239.mp4;cab_2259.mp4;cab_2280.mp4)"
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 1,7 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,0 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,8 clip thật < mục tiêu 10
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,dòng 3: yawn chỉ 3/63 frame mouth=yawn
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,mouth=yawn liên tục 63 frame nhưng không có sự kiện yawn
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,eye=closed liên tục 48 frame nhưng không có sự kiện eyes_closed
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,dòng 6: eyes_closed nhưng 18 frame eye=open
+dms,cab_1004,300-304,gia_tri_khong_hop_le,tb,DMS,gaze = (trống)
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,dòng 10: eyes_closed nhưng 6 frame eye=open
+dms,cab_1007,150-194,chong_lan,tb,DMS,dòng 9 (150-185) và 10 (156-194) cùng eyes_closed
+dms,cab_1003,154-171,ear_vs_nhan,tb,DMS × Bài 3,eye=open nhưng EAR mattrai xuống 0.027 < ngưỡng 0.094 (45% trung vị EAR mở của clip)
+dms,cab_1004,92-109,ear_vs_nhan,tb,DMS × Bài 3,"eye=open nhưng EAR matphai,mattrai xuống 0.021 < ngưỡng 0.136 (45% trung vị EAR mở của clip)"
+dms,cab_1002,30-60,dao_trai_phai,tb,Bài 3,"đảo trái/phải theo ảnh: longmaytrai/longmayphai,mattrai/matphai"
+dms,cab_1005,200-209,trung_point_id,tb,Bài 3,Point ID lặp: 20
+dms,cab_1006,220-230,occ_va_out,tb,Bài 3,điểm vừa Occluded vừa Outside: 27
+dms,cab_1006,20-80,thieu_skeleton,tb,Bài 3,thiếu hẳn skeleton: longmayphai
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,S2 belt=fastened nhưng không có mặt nạ diagonal
+oms,19,ann=131;132,mat_na_trung,cao,Bài 2,hai mặt nạ trùng 92% diện tích mặt nạ nhỏ
+oms,21,ann=145;146,mat_na_phu_tay,cao,Bài 2,cổ tay 10 Visible nằm trong mặt nạ dây chéo S1
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,đảo L/R theo ảnh: x(7)=391 >= x(6)=219; x(13)=360 >= x(12)=248
+oms,26,ann=180,pose_occ_out,tb,Bài 4,điểm [14] vừa occluded vừa outside
+oms,28,ann=194,pose_thieu_scope,tb,Bài 4,chỉ 5/17 điểm Visible mà scope không phải UNCERTAIN_SCOPE
+oms,31,ann=206,thieu_pose,cao,Bài 4,person không có điểm pose nào
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,"toạ độ trong ghi chú: bãi thử 21.0131, 105.7768"
+hoso,tran.thi.binh_dms03.mp4,file+ghi_chu,danh_tinh_ten_nang_cao,cao,Ô 2,tên người dạng chữ thường
+hoso,cab_2276.mp4,ghi_chu,danh_tinh_bien_so,cao,Ô 2,biển số xe: 30A-512.34
+dms,cab_1008,124-175,mar_vs_nhan,tb,DMS × Bài 3,MAR > 0.50 trong 52 frame nhưng mouth=closed
+dms,cab_1003,,lech_kich_ban,thap,DMS,"DMS-03 kỳ vọng {'eyes_closed': 2}, đã gán {'eyes_closed': 1}"
+dms,cab_1007,,lech_kich_ban,thap,DMS,"DMS-07 kỳ vọng {'eyes_closed': 1}, đã gán {'eyes_closed': 2}"
+oms,3,ann=18,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S5 nhưng trung điểm hông ở S4
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1,ghế trẻ em S3 không có trẻ: ghế trống hay thiếu nhãn trẻ? mở ảnh
+oms,15,ann=107,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S5 nhưng trung điểm hông ở S4
+oms,15,ann=107;106,ghe_tre_lech,tb,Bài 1,trẻ nằm trong ghế trẻ em S4 nhưng seat=S5
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1,ghế trẻ em S5 không có trẻ: ghế trống hay thiếu nhãn trẻ? mở ảnh
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 1,belt=fastened nhưng hai vai không Visible (cân nhắc unknown)
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1,ghế trẻ em S3 không có trẻ: ghế trống hay thiếu nhãn trẻ? mở ảnh
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1,ghế trẻ em S4 không có trẻ: ghế trống hay thiếu nhãn trẻ? mở ảnh
+oms,38,ann=246,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S4 nhưng trung điểm hông ở S3
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1,ghế trẻ em S4 không có trẻ: ghế trống hay thiếu nhãn trẻ? mở ảnh
+dms,cab_1001,180-181,nhay_diem,tb,Bài 3,skeleton nhảy > 10% bề rộng mặt
+dms,cab_1006,122-188,thu_tu_doc,thap,Bài 3,thứ tự dọc mắt<mũi<miệng không giữ (mặt ngửa có thể hợp lệ)
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3,điểm nằm ngoài hộp mặt
