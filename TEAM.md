@@ -12,6 +12,6 @@
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
 | Setup và tích hợp script | Nguyễn Văn Đại | `src/kiem_cabin.py`; lô luyện 45 cờ, precision/recall bắt buộc 100%/100%; 8 test đạt |
-| Đối chiếu cờ DMS, OMS và hồ sơ | A: OMS + hồ sơ · B: DMS | `ket-qua/issue_list.csv` (36 cờ), `ket-qua/issue/` |
 | Tổng hợp Ô 4 và quyết định lô | Đỗ Thị Huyền (A đọc lại) | `report/team/group_report.md` — Hold + Rework |
+| Đối chiếu cờ DMS, OMS và hồ sơ | A: OMS + hồ sơ · B: DMS | `ket-qua/issue_list.csv` (36 cờ), `ket-qua/issue/` |
 | Soát fork và hồ sơ nộp | Cả hai | checklist Giai đoạn 5, `ket-qua/report_CAB-B01.csv` sinh lại từ commit nộp |
